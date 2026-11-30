@@ -88,7 +88,7 @@ Python 3.10+, `torch>=2.6`, `transformers>=4.40`, `huggingface_hub`, `datasets`,
 
 ## AI assistance
 
-Developed with substantial assistance from an AI assistant (Claude, Anthropic): code, statistical
+Developed with assistance from an AI assistant (Claude, Anthropic): code, statistical
 analysis, literature search and drafting. Independent AI reviewers audited the design, and they
 found several of the errors recorded in `AUDIT.md`. All design decisions and claims are the
 author's responsibility.
